@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 404a2aae-5b26-406a-bed3-06793429f0e2]
 /** @type {import('tailwindcss').Config} */
 // Design system (ui-ux-pro-max: "Flat Design" for SaaS/finance dashboards).
 // All colors are semantic tokens defined as CSS variables in styles.css so

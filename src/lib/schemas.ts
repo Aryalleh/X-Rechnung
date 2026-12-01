@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 404a2aae-5b26-406a-bed3-06793429f0e2]
 /** Zod schemas — all inbound payloads are validated before touching D1. */
 import { z } from 'zod';
 import { UNITS, PAYMENT_METHODS, TAX_SCENARIOS, DOCUMENT_TYPES } from '../config/constants';

@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 404a2aae-5b26-406a-bed3-06793429f0e2]
 /** Tiny typed API client. All mutating calls carry the CSRF header the
  * backend requires (X-Requested-With) and the UI language (X-UI-Lang) so
  * server messages come back in the user's language. */

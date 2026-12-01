@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 404a2aae-5b26-406a-bed3-06793429f0e2]
 /** Small dependency-free SVG bar charts (single series + grouped two-series).
  * Colors come from --chart-1 / --chart-2 (validated for CVD in light + dark).
  * Every bar has a hover/focus tooltip; a visually hidden table mirrors the data. */

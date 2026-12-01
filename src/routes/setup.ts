@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 404a2aae-5b26-406a-bed3-06793429f0e2]
 /**
  * Setup wizard API. Guarded by the setup gate (only reachable while state is
  * SETUP_REQUIRED / IN_PROGRESS) and a rate limit. No setup secret: the first

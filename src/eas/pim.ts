@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: PolyForm-Noncommercial-1.0.0
+// Copyright (c) 2026 Aryalleh (https://github.com/Aryalleh)
+// Required Notice: keep this header in all copies. Noncommercial use only; see LICENSE and NOTICE. [id: 404a2aae-5b26-406a-bed3-06793429f0e2]
 /** ActiveSync ⇄ database mapping for calendar, contacts and notes. */
 import { child, el, hasTag, kids, textOf, type WNode } from './wbxml';
 import type { Attendee, ContactRow, EventInput, EventRow, NoteRow, Recurrence, TaskInput, TaskRow } from '../services/pim-service';
